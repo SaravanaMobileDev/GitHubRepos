@@ -1,0 +1,20 @@
+//
+//  Endpoint.swift
+//  GitHubRepos
+//
+//  Created by Saravana Ganesh L on 21/04/26.
+//
+
+import Foundation
+
+struct Endpoint {
+    let path: String
+    let queryItems: [URLQueryItem]
+    
+    var url: URL? {
+        var urlComponents = URLComponents(string: Constant.baseURL)
+        urlComponents?.queryItems = queryItems
+        urlComponents?.path = path
+        return urlComponents?.url
+    }
+}
