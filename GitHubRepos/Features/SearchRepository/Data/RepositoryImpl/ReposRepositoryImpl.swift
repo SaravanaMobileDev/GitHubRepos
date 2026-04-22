@@ -18,10 +18,11 @@ final class ReposRepositoryImpl {
 extension ReposRepositoryImpl: ReposRepositoryProtocol {
     func searchRepos(_ query: String) async throws -> [Repository] {
         let endPoint = Endpoint(
-            path: Constant.baseURL,
+            path: Constant.path,
             queryItems: [
                 URLQueryItem(name: "q", value: query),
-                URLQueryItem(name: "sort",value: "stars")
+                URLQueryItem(name: "sort",value: "stars"),
+                URLQueryItem(name: "per_page", value: "20")
             ]
         )
         guard let url = endPoint.url else { throw AppError.invalidUrl }

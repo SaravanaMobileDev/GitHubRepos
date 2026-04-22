@@ -19,7 +19,7 @@ final class SearchRepositoryUseCaseImpl: SearchRepositoryUseCase {
     }
     
     func execute(_ query: String) async throws -> [Repository] {
-        guard query.isEmpty else { return [] }
+        guard !query.isEmpty else { return [] }
         
         return try await repository.searchRepos(query)
     }

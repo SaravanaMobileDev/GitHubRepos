@@ -13,8 +13,8 @@ struct Endpoint {
     
     var url: URL? {
         var urlComponents = URLComponents(string: Constant.baseURL)
-        urlComponents?.queryItems = queryItems
         urlComponents?.path = path
+        urlComponents?.queryItems = queryItems
         return urlComponents?.url
     }
 }

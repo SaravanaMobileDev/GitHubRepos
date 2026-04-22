@@ -13,7 +13,7 @@ struct RepositoryMapper {
             id: dto.id,
             name: dto.name,
             description: dto.description,
-            stars: dto.startgazers_count,
+            stars: dto.stargazers_count,
             ownerName: dto.owner.login,
             avartarURL: dto.owner.avatar_url
         )

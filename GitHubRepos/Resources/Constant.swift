@@ -9,4 +9,5 @@ import Foundation
 
 struct Constant {
     static let baseURL = "https://api.github.com"
+    static let path = "/search/repositories"
 }

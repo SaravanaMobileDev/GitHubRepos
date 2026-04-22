@@ -14,7 +14,7 @@ struct RepositoryDTO: Decodable {
     let id: Int
     let name: String
     let description: String?
-    let startgazers_count: Int
+    let stargazers_count: Int
     let owner: OwnerDTO
     
     struct OwnerDTO: Decodable {

@@ -32,10 +32,11 @@ final class SearchViewModel {
     func onQueryChanged() {
         task?.cancel()
         
-        task = Task {
+        task = Task { [weak self] in
+            guard let self else { return }
             try? await Task.sleep(nanoseconds: 500_000_000)
             guard !Task.isCancelled else { return }
-            await search()
+            await self.search()
         }
     }
     
@@ -46,7 +47,7 @@ final class SearchViewModel {
         }
         state = .loading
         do {
-            let repos: [Repository] = try await useCase.execute(query)
+            let repos: [Repository] = try await useCase.execute(query.lowercased())
             state = .success(repos)
         } catch {
             state = .error(error.localizedDescription)

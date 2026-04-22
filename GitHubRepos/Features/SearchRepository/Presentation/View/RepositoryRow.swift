@@ -10,18 +10,13 @@ import SwiftUI
 struct RepositoryRow: View {
     let repo: Repository
     var body: some View {
-        LazyHStack(alignment: .top, spacing: 12) {
-            AsyncImage(url: URL(string: repo.avartarURL)) { image in
-                image.resizable()
-            } placeholder: {
-                ProgressView()
-            }
-            .frame(width: 40, height: 40)
-            .clipShape(Circle())
+        HStack(alignment: .center, spacing: 12) {
+            CachedImageView(urlString: repo.avartarURL)
             
-            LazyVStack(alignment: .leading, spacing: 4) {
+            VStack(alignment: .leading, spacing: 4) {
                 Text(repo.name)
                     .font(.headline)
+                    .lineLimit(1)
                 Text(repo.description ?? "")
                     .font(.subheadline)
                     .lineLimit(2)
@@ -33,5 +28,5 @@ struct RepositoryRow: View {
 }
 
 #Preview {
-    RepositoryRow(repo: Repository.init(id: 1, name: "Super", description: "", stars: 5, ownerName: "Rajini", avartarURL: "https://avatars.githubusercontent.com/u/26993056?v=4"))
+    RepositoryRow(repo: Repository.init(id: 1, name: "Super", description: "Opening the emoji picker in Xcode is the same as anywhere on macOS.", stars: 544342, ownerName: "Rajini", avartarURL: "https://avatars.githubusercontent.com/u/42816656?v=4"))
 }
