@@ -12,6 +12,8 @@ struct RepositoryRow: View {
     var body: some View {
         HStack(alignment: .center, spacing: 12) {
             CachedImageView(urlString: repo.avatarURL)
+                .frame(width: 40, height: 40, alignment: .center)
+                .clipShape(Circle())
             
             VStack(alignment: .leading, spacing: 4) {
                 Text(repo.name)

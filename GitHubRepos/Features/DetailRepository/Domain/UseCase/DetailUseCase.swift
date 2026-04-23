@@ -19,6 +19,6 @@ struct DetailUseCase: DetailUseCaseProtocol {
     }
     
     func execute(for id: Int) async throws -> RepositoryDetail {
-        return try await detailRepo.getRepoDetail(for: id)
+        try await detailRepo.getRepoDetail(for: id)
     }
 }

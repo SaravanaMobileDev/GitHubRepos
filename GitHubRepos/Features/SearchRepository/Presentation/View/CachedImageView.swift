@@ -13,8 +13,6 @@ struct CachedImageView: View {
     
     var body: some View {
         content
-            .frame(width: 40, height: 40, alignment: .center)
-            .clipShape(Circle())
             .task(id: urlString) {
                 await imageLoader.loadImage(from: urlString)
             }

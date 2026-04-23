@@ -8,14 +8,28 @@
 import Foundation
 
 struct RepositoryDetail: Identifiable, Equatable {
-    let id: Int
-    let name: String
-    let description: String?
-    let ownerName: String
-    let starsCount: Int
-    let forkCount: Int
-    let avatarUrl: String
-    let createdDate: String
-    let lastUpdatedDate: String
-    let lastPushedDate: String
+    var id: Int
+    var name: String
+    var description: String?
+    var ownerName: String
+    var starsCount: Int
+    var forkCount: Int
+    var avatarUrl: String
+    var createdDate: String
+    var lastUpdatedDate: String
+    var lastPushedDate: String
+}
+
+extension RepositoryDetail {
+    mutating func fromRepo(_ repository: Repository) {
+        self.id = repository.id
+        self.avatarUrl = repository.avatarURL
+        self.starsCount = repository.stars
+        self.name = repository.name
+        self.forkCount = 0
+        self.ownerName = repository.ownerName
+        self.createdDate = ""
+        self.lastPushedDate = ""
+        self.lastUpdatedDate = ""
+    }
 }

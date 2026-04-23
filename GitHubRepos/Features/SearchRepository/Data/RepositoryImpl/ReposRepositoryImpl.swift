@@ -18,7 +18,7 @@ final class ReposRepositoryImpl {
 extension ReposRepositoryImpl: ReposRepositoryProtocol {
     func searchRepos(_ query: String) async throws -> [Repository] {
         let endPoint = Endpoint(
-            path: Constant.path,
+            path: Constant.searchPath,
             queryItems: [
                 URLQueryItem(name: "q", value: query),
                 URLQueryItem(name: "sort",value: "stars")
