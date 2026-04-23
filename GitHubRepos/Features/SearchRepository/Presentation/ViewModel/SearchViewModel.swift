@@ -8,7 +8,7 @@
 import Foundation
 import SwiftUI
 
-enum ViewState {
+enum ViewState: Equatable {
     case idle
     case loading
     case success([Repository])
@@ -40,7 +40,7 @@ final class SearchViewModel {
         }
     }
     
-    private func search() async {
+    func search() async {
         guard !query.isEmpty else {
             state = .idle
             return

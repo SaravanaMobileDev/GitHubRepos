@@ -12,7 +12,7 @@ struct GitHubReposApp: App {
     private let appContainer = AppContainer()
     var body: some Scene {
         WindowGroup {
-            SearchView(viewModel: appContainer.makeViewModel())
+            SearchView(appContainer)
         }
     }
 }

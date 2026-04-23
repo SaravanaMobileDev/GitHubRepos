@@ -9,6 +9,10 @@ import SwiftUI
 
 struct SearchView: View {
     @State var viewModel: SearchViewModel
+    
+    init(_ appContainer: AppContainer) {
+        _viewModel = State(initialValue: appContainer.makeViewModel())
+    }
     var body: some View {
         NavigationStack {
             content
@@ -42,5 +46,5 @@ extension SearchView {
 }
 
 #Preview {
-    SearchView(viewModel: SearchViewModel(SearchRepositoryUseCaseImpl(ReposRepositoryImpl(APIClient(.shared)))))
+    SearchView(AppContainer())
 }

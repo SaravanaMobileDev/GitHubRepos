@@ -21,8 +21,7 @@ extension ReposRepositoryImpl: ReposRepositoryProtocol {
             path: Constant.path,
             queryItems: [
                 URLQueryItem(name: "q", value: query),
-                URLQueryItem(name: "sort",value: "stars"),
-                URLQueryItem(name: "per_page", value: "20")
+                URLQueryItem(name: "sort",value: "stars")
             ]
         )
         guard let url = endPoint.url else { throw AppError.invalidUrl }

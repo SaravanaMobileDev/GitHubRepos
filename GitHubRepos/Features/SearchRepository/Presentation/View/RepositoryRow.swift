@@ -11,7 +11,7 @@ struct RepositoryRow: View {
     let repo: Repository
     var body: some View {
         HStack(alignment: .center, spacing: 12) {
-            CachedImageView(urlString: repo.avartarURL)
+            CachedImageView(urlString: repo.avatarURL)
             
             VStack(alignment: .leading, spacing: 4) {
                 Text(repo.name)
@@ -28,5 +28,5 @@ struct RepositoryRow: View {
 }
 
 #Preview {
-    RepositoryRow(repo: Repository.init(id: 1, name: "Super", description: "Opening the emoji picker in Xcode is the same as anywhere on macOS.", stars: 544342, ownerName: "Rajini", avartarURL: "https://avatars.githubusercontent.com/u/42816656?v=4"))
+    RepositoryRow(repo: Repository.init(id: 1, name: "Super", description: "Opening the emoji picker in Xcode is the same as anywhere on macOS.", stars: 544342, ownerName: "Rajini", avatarURL: "https://avatars.githubusercontent.com/u/42816656?v=4"))
 }

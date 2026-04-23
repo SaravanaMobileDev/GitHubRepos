@@ -7,11 +7,11 @@
 
 import Foundation
 
-struct Repository: Identifiable, Decodable {
+struct Repository: Identifiable, Equatable {
     let id: Int
     let name: String
     let description: String?
     let stars: Int
     let ownerName: String
-    let avartarURL: String
+    let avatarURL: String
 }

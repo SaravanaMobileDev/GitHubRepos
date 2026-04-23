@@ -6,8 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		99FDC7922F99372400A2B648 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 99FDC73C2F97DB4C00A2B648 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99FDC7432F97DB4C00A2B648;
+			remoteInfo = GitHubRepos;
+		};
+		99FDC7A82F99E2C800A2B648 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 99FDC73C2F97DB4C00A2B648 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99FDC7432F97DB4C00A2B648;
+			remoteInfo = GitHubRepos;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		99FDC7442F97DB4C00A2B648 /* GitHubRepos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GitHubRepos.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		99FDC78E2F99372400A2B648 /* GitHubReposTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GitHubReposTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		99FDC7A22F99E2C800A2B648 /* GitHubReposUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GitHubReposUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +35,34 @@
 			path = GitHubRepos;
 			sourceTree = "<group>";
 		};
+		99FDC78F2F99372400A2B648 /* GitHubReposTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GitHubReposTests;
+			sourceTree = "<group>";
+		};
+		99FDC7A32F99E2C800A2B648 /* GitHubReposUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GitHubReposUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		99FDC7412F97DB4C00A2B648 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99FDC78B2F99372400A2B648 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99FDC79F2F99E2C800A2B648 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +76,8 @@
 			isa = PBXGroup;
 			children = (
 				99FDC7462F97DB4C00A2B648 /* GitHubRepos */,
+				99FDC78F2F99372400A2B648 /* GitHubReposTests */,
+				99FDC7A32F99E2C800A2B648 /* GitHubReposUITests */,
 				99FDC7452F97DB4C00A2B648 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +86,8 @@
 			isa = PBXGroup;
 			children = (
 				99FDC7442F97DB4C00A2B648 /* GitHubRepos.app */,
+				99FDC78E2F99372400A2B648 /* GitHubReposTests.xctest */,
+				99FDC7A22F99E2C800A2B648 /* GitHubReposUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +117,52 @@
 			productReference = 99FDC7442F97DB4C00A2B648 /* GitHubRepos.app */;
 			productType = "com.apple.product-type.application";
 		};
+		99FDC78D2F99372400A2B648 /* GitHubReposTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99FDC7942F99372400A2B648 /* Build configuration list for PBXNativeTarget "GitHubReposTests" */;
+			buildPhases = (
+				99FDC78A2F99372400A2B648 /* Sources */,
+				99FDC78B2F99372400A2B648 /* Frameworks */,
+				99FDC78C2F99372400A2B648 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99FDC7932F99372400A2B648 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				99FDC78F2F99372400A2B648 /* GitHubReposTests */,
+			);
+			name = GitHubReposTests;
+			packageProductDependencies = (
+			);
+			productName = GitHubReposTests;
+			productReference = 99FDC78E2F99372400A2B648 /* GitHubReposTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		99FDC7A12F99E2C800A2B648 /* GitHubReposUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99FDC7AA2F99E2C800A2B648 /* Build configuration list for PBXNativeTarget "GitHubReposUITests" */;
+			buildPhases = (
+				99FDC79E2F99E2C800A2B648 /* Sources */,
+				99FDC79F2F99E2C800A2B648 /* Frameworks */,
+				99FDC7A02F99E2C800A2B648 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99FDC7A92F99E2C800A2B648 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				99FDC7A32F99E2C800A2B648 /* GitHubReposUITests */,
+			);
+			name = GitHubReposUITests;
+			packageProductDependencies = (
+			);
+			productName = GitHubReposUITests;
+			productReference = 99FDC7A22F99E2C800A2B648 /* GitHubReposUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +175,14 @@
 				TargetAttributes = {
 					99FDC7432F97DB4C00A2B648 = {
 						CreatedOnToolsVersion = 26.0.1;
+					};
+					99FDC78D2F99372400A2B648 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 99FDC7432F97DB4C00A2B648;
+					};
+					99FDC7A12F99E2C800A2B648 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 99FDC7432F97DB4C00A2B648;
 					};
 				};
 			};
@@ -100,12 +201,28 @@
 			projectRoot = "";
 			targets = (
 				99FDC7432F97DB4C00A2B648 /* GitHubRepos */,
+				99FDC78D2F99372400A2B648 /* GitHubReposTests */,
+				99FDC7A12F99E2C800A2B648 /* GitHubReposUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		99FDC7422F97DB4C00A2B648 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99FDC78C2F99372400A2B648 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99FDC7A02F99E2C800A2B648 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +239,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		99FDC78A2F99372400A2B648 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99FDC79E2F99E2C800A2B648 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		99FDC7932F99372400A2B648 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99FDC7432F97DB4C00A2B648 /* GitHubRepos */;
+			targetProxy = 99FDC7922F99372400A2B648 /* PBXContainerItemProxy */;
+		};
+		99FDC7A92F99E2C800A2B648 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99FDC7432F97DB4C00A2B648 /* GitHubRepos */;
+			targetProxy = 99FDC7A82F99E2C800A2B648 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		99FDC74D2F97DB4F00A2B648 /* Debug */ = {
@@ -306,6 +450,84 @@
 			};
 			name = Release;
 		};
+		99FDC7952F99372400A2B648 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.testsg.GitHubReposTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GitHubRepos.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GitHubRepos";
+			};
+			name = Debug;
+		};
+		99FDC7962F99372400A2B648 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.testsg.GitHubReposTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GitHubRepos.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GitHubRepos";
+			};
+			name = Release;
+		};
+		99FDC7AB2F99E2C800A2B648 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.testsg.GitHubReposUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GitHubRepos;
+			};
+			name = Debug;
+		};
+		99FDC7AC2F99E2C800A2B648 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.testsg.GitHubReposUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GitHubRepos;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -323,6 +545,24 @@
 			buildConfigurations = (
 				99FDC7502F97DB4F00A2B648 /* Debug */,
 				99FDC7512F97DB4F00A2B648 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99FDC7942F99372400A2B648 /* Build configuration list for PBXNativeTarget "GitHubReposTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99FDC7952F99372400A2B648 /* Debug */,
+				99FDC7962F99372400A2B648 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99FDC7AA2F99E2C800A2B648 /* Build configuration list for PBXNativeTarget "GitHubReposUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99FDC7AB2F99E2C800A2B648 /* Debug */,
+				99FDC7AC2F99E2C800A2B648 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
