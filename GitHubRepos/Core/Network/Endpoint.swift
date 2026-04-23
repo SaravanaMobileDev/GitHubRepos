@@ -9,7 +9,7 @@ import Foundation
 
 struct Endpoint {
     let path: String
-    let queryItems: [URLQueryItem]
+    var queryItems: [URLQueryItem]?
     
     var url: URL? {
         var urlComponents = URLComponents(string: Constant.baseURL)
